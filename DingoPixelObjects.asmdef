@@ -1,0 +1,9 @@
+{
+  "name": "DingoPixelObjects",
+  "references": [
+    "Dingo.UnityExtensions",
+    "Unity.RenderPipelines.Universal.2D.Runtime"
+  ],
+  "includePlatforms": [],
+  "autoReferenced": true
+}

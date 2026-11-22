@@ -1,0 +1,11 @@
+{
+  "name": "DingoPixelObjects.Editor",
+  "references": [
+    "DingoPixelObjects",
+    "Unity.RenderPipelines.Universal.2D.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}
